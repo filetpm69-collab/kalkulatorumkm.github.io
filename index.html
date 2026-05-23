@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator UMKM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="kalkulator-box">
+        <h2>Kalkulator Penjualan UMKM</h2>
+        
+        <label>Harga Produk (Rp):</label>
+        <input type="number" id="harga" placeholder="Contoh: 15000" oninput="hitungTotal()">
+
+        <label>Jumlah Barang:</label>
+        <input type="number" id="jumlah" placeholder="Contoh: 5" oninput="hitungTotal()">
+
+        <label>Diskon (%):</label>
+        <input type="number" id="diskon" placeholder="Contoh: 10 (Opsional)" oninput="hitungTotal()">
+
+        <div class="hasil-box">
+            <h3>Total Pembayaran:</h3>
+            <p id="totalBelanja">Rp 0</p>
+        </div>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
